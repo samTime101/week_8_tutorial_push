@@ -1,7 +1,7 @@
 package week8_tutorial;
 
-public class Main {
+public class Book {
 	public static void main(String args[]) {
-		System.out.println("Hello world");
+		System.out.println("This is a class of a BOOK");
 	}
 }
